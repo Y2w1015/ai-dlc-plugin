@@ -12,47 +12,47 @@ description: "Use for the INCEPTION phase of AI-DLC workflow. Handles workspace 
 
 ## Stage Execution
 
-Execute stages in order. For each stage, read its rule file from `.claude/aicoding-dlc-rules/inception/` before executing.
+Execute stages in order. For each stage, read its rule file from `rules/inception/` before executing.
 
 ### 1. Workspace Detection (Always)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/workspace-detection.md`
+- **Rule file:** `rules/inception/workspace-detection.md`
 - Detect project mode (existing project) vs task mode (standalone task)
 - Determine `aidlc-docs/` location
 - Create directory structure if needed
 
 ### 2. Reverse Engineering (Conditional - brownfield only)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/reverse-engineering.md`
+- **Rule file:** `rules/inception/reverse-engineering.md`
 - **Skip if:** greenfield project with no existing code
 - Analyze existing codebase structure, patterns, and conventions
 - Document findings in `aidlc-docs/inception/reverse-engineering/`
 
 ### 3. Requirements Analysis (Always - adaptive depth)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/requirements-analysis.md`
+- **Rule file:** `rules/inception/requirements-analysis.md`
 - Gather and clarify requirements through structured questions
 - Use multiple choice format per `common/question-format-guide.md`
 - Scale depth to complexity (simple change = light analysis, complex feature = full analysis)
 - Document in `aidlc-docs/inception/requirements/`
 
 ### 4. User Stories (Conditional)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/user-stories.md`
+- **Rule file:** `rules/inception/user-stories.md`
 - **Skip if:** simple change or bug fix
 - Create user stories with acceptance criteria
 - Document in `aidlc-docs/inception/user-stories/`
 
 ### 5. Workflow Planning (Always)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/workflow-planning.md`
+- **Rule file:** `rules/inception/workflow-planning.md`
 - Create execution plan for CONSTRUCTION phase
 - Determine which construction stages each unit needs
 - Document in `aidlc-docs/inception/plans/`
 
 ### 6. Application Design (Conditional)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/application-design.md`
+- **Rule file:** `rules/inception/application-design.md`
 - **Skip if:** simple change that doesn't affect architecture
 - High-level architecture and component design
 - Document in `aidlc-docs/inception/application-design/`
 
 ### 7. Units Generation (Conditional)
-- **Rule file:** `.claude/aicoding-dlc-rules/inception/units-generation.md`
+- **Rule file:** `rules/inception/units-generation.md`
 - **Skip if:** single-unit change
 - Break work into implementation units
 - Define unit boundaries and dependencies

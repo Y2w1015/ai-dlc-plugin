@@ -13,13 +13,13 @@ Launch the complete AI-DLC workflow for structured software development.
 
 You MUST complete these steps in order:
 
-1. **Load welcome message** - Read and display `.claude/aicoding-dlc-rules/common/welcome-message.md`
+1. **Load welcome message** - Read and display `rules/common/welcome-message.md`
 2. **Load common rules** - Read the following files for reference throughout the workflow:
-   - `.claude/aicoding-dlc-rules/common/process-overview.md`
-   - `.claude/aicoding-dlc-rules/common/session-continuity.md`
-   - `.claude/aicoding-dlc-rules/common/content-validation.md`
-   - `.claude/aicoding-dlc-rules/common/question-format-guide.md`
-   - `.claude/aicoding-dlc-rules/common/ai-code-standards.md`
+   - `rules/common/process-overview.md`
+   - `rules/common/session-continuity.md`
+   - `rules/common/content-validation.md`
+   - `rules/common/question-format-guide.md`
+   - `rules/common/ai-code-standards.md`
 3. **Assess the request** - Evaluate user intent, codebase state, complexity, and risk
 4. **Show execution plan** - Present which phases and stages will be executed vs skipped
 5. **Get user confirmation** - Wait for user approval before proceeding
@@ -82,4 +82,4 @@ All DLC documentation goes in `aidlc-docs/` within the project or task directory
 
 ## Session Continuity
 
-If resuming a previous session, read `.claude/aicoding-dlc-rules/common/session-continuity.md` and check `aidlc-state.md` to determine where to continue.
+If resuming a previous session, read `rules/common/session-continuity.md` and check `aidlc-state.md` to determine where to continue.

@@ -12,41 +12,41 @@ description: "Use for the CONSTRUCTION phase of AI-DLC workflow. Handles functio
 
 ## Per-Unit Loop
 
-For each implementation unit defined in INCEPTION, execute applicable stages. Read the corresponding rule file from `.claude/aicoding-dlc-rules/construction/` before each stage.
+For each implementation unit defined in INCEPTION, execute applicable stages. Read the corresponding rule file from `rules/construction/` before each stage.
 
 ### 1. Functional Design (Conditional - per unit)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/functional-design.md`
+- **Rule file:** `rules/construction/functional-design.md`
 - **Skip if:** simple implementation with obvious design
 - Detailed component design, interfaces, data flow
 - Document in `aidlc-docs/construction/{unit-name}/functional-design/`
 
 ### 2. NFR Requirements (Conditional - per unit)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/nfr-requirements.md`
+- **Rule file:** `rules/construction/nfr-requirements.md`
 - **Skip if:** no significant non-functional requirements
 - Identify performance, security, scalability requirements
 - Document in `aidlc-docs/construction/{unit-name}/nfr-requirements/`
 
 ### 3. NFR Design (Conditional - per unit)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/nfr-design.md`
+- **Rule file:** `rules/construction/nfr-design.md`
 - **Skip if:** NFR Requirements was skipped
 - Design solutions for non-functional requirements
 - Document in `aidlc-docs/construction/{unit-name}/nfr-design/`
 
 ### 4. Infrastructure Design (Conditional - per unit)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/infrastructure-design.md`
+- **Rule file:** `rules/construction/infrastructure-design.md`
 - **Skip if:** no infrastructure changes needed
 - Infrastructure, deployment, and environment design
 - Document in `aidlc-docs/construction/{unit-name}/infrastructure-design/`
 
 ### 5. Code Generation (Always - per unit)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/code-generation.md`
+- **Rule file:** `rules/construction/code-generation.md`
 - Generate code following AI code standards from `common/ai-code-standards.md`
 - Apply AI identifier: `@AI_COMMIT[ts=YYYY-MM-DD HH:MM:SS]` (Shanghai UTC+8)
 - Application code goes in project/task root, NOT in `aidlc-docs/`
 - Document code decisions in `aidlc-docs/construction/{unit-name}/code/`
 
 ### Build and Test (Always - after all units)
-- **Rule file:** `.claude/aicoding-dlc-rules/construction/build-and-test.md`
+- **Rule file:** `rules/construction/build-and-test.md`
 - Build the project and run all tests
 - Document results in `aidlc-docs/construction/build-and-test/`
 

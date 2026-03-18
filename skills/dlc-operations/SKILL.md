@@ -12,7 +12,7 @@ description: "Use for the OPERATIONS phase of AI-DLC workflow. Currently a place
 
 ## Current Behavior
 
-- **Rule file:** `.claude/aicoding-dlc-rules/operations/operations.md`
+- **Rule file:** `rules/operations/operations.md`
 - Read the rule file for any future instructions
 - Inform the user that OPERATIONS is a placeholder phase
 - All build/test activities are completed in CONSTRUCTION
