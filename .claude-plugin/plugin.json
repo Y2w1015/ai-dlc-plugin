@@ -1,0 +1,10 @@
+{
+  "name": "ai-dlc",
+  "description": "AI-Driven Development Life Cycle - structured workflow for software development with three phases: Inception, Construction, and Operations",
+  "version": "1.0.0",
+  "author": {
+    "name": "weiwen_you"
+  },
+  "license": "MIT",
+  "keywords": ["workflow", "sdlc", "development-lifecycle", "inception", "construction", "requirements", "design"]
+}

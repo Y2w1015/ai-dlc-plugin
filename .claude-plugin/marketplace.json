@@ -1,0 +1,15 @@
+{
+  "name": "ai-dlc-marketplace",
+  "description": "AI-DLC plugin marketplace",
+  "owner": {
+    "name": "weiwen_you"
+  },
+  "plugins": [
+    {
+      "name": "ai-dlc",
+      "description": "AI-Driven Development Life Cycle - structured workflow for software development",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
